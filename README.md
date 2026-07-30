@@ -1,4 +1,4 @@
-## Hi, I'm Bhakti 👋
+## Hi, I'm Bhakti 
 
 Software Engineer Trainee @ Rigel Networks | Building across **Full-Stack** and **AI/LLM Engineering**
 
